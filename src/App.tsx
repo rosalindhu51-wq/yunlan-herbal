@@ -48,7 +48,7 @@ export default function App() {
     'brand-intro': '/about/intro',
     'ingredients': '/about/material',
     'traceability-factory': '/about/factory',
-    'traceability': '/about/factory',
+    'traceability': '/traceability',
     'museum': '/about/museum',
     'career': '/about/career',
     'traceability-base': '/traceability/base',

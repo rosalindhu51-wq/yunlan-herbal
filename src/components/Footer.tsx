@@ -31,15 +31,15 @@ export default function Footer({ onNavigate, onSelectProduct, onSelectArticle }:
   };
 
   const linkClass = (path: string) =>
-    `hover:text-[#FFD700] transition-colors duration-200 cursor-pointer ${
-      location.pathname === path ? 'text-[#FFD700] font-semibold' : 'text-white/75'
+    `hover:text-[#FFD700] transition-colors duration-200 cursor-pointer py-1 inline-block ${
+      location.pathname === path ? 'text-[#FFD700] font-semibold' : 'text-white/80'
     }`;
 
   return (
-    <footer id="main-footer" className="bg-[#3c8639] text-white pt-5 md:pt-16 pb-5 md:pb-8 border-t border-[#FFD700]/20 font-sans">
+    <footer id="main-footer" className="bg-[#3c8639] text-white pt-6 md:pt-16 pb-5 md:pb-8 border-t border-[#FFD700]/20 font-sans">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Mobile Footer Layout */}
-        <div className="md:hidden flex flex-col space-y-2 py-0.5 pb-2 border-b border-white/10 text-center">
+        <div className="md:hidden flex flex-col space-y-3 py-1 pb-3 border-b border-white/10 text-center">
           <div className="flex justify-center pt-0.5">
             <div
               className="cursor-pointer group"
@@ -48,23 +48,17 @@ export default function Footer({ onNavigate, onSelectProduct, onSelectArticle }:
                 if (onNavigate) onNavigate('home');
               }}
             >
-              <img
-                src="./images/logo.svg"
-                alt="云岚本草"
-                className="h-8 w-auto object-contain mx-auto"
-              />
+              <img src="./images/logo.svg" alt="云岚本草" className="h-8 w-auto object-contain mx-auto" />
             </div>
           </div>
 
-          <div className="grid grid-cols-3 gap-1 px-1 text-center">
+          <div className="grid grid-cols-3 gap-2 px-1 text-center">
             <div className="space-y-1">
-              <h4 className="text-[#FFD700] font-semibold text-[15px] tracking-wider font-serif">
-                臻品系列
-              </h4>
+              <h4 className="text-[#FFD700] font-semibold text-[15px] tracking-wider font-serif">臻品系列</h4>
               <ul className="space-y-0.5 text-[13px]">
                 {[
-                  { name: '青溪石斛精粹原浆', id: 'dendrobium' },
-                  { name: '云岚臻萃破壁粉', id: 'ganoderma' }
+                  { name: '石斛精粹原液', id: 'dendrobium' },
+                  { name: '臻萃破壁粉', id: 'ganoderma' }
                 ].map((prod) => (
                   <li key={prod.name}>
                     <button
@@ -72,7 +66,7 @@ export default function Footer({ onNavigate, onSelectProduct, onSelectArticle }:
                         navigate(`/products/${prod.id}`);
                         if (onSelectProduct) onSelectProduct(prod.id);
                       }}
-                      className={`${linkClass(`/products/${prod.id}`)} text-center`}
+                      className={`${linkClass(`/products/${prod.id}`)} min-h-[36px]`}
                     >
                       {prod.name}
                     </button>
@@ -82,9 +76,7 @@ export default function Footer({ onNavigate, onSelectProduct, onSelectArticle }:
             </div>
 
             <div className="space-y-1">
-              <h4 className="text-[#FFD700] font-semibold text-[15px] tracking-wider font-serif">
-                品牌动态
-              </h4>
+              <h4 className="text-[#FFD700] font-semibold text-[15px] tracking-wider font-serif">品牌动态</h4>
               <ul className="space-y-0.5 text-[13px]">
                 {[
                   { name: '社会公益', id: 'charity' },
@@ -99,7 +91,7 @@ export default function Footer({ onNavigate, onSelectProduct, onSelectArticle }:
                           navigate(path);
                           if (onSelectArticle) onSelectArticle(news.id as any);
                         }}
-                        className={`${linkClass(path)} text-center`}
+                        className={`${linkClass(path)} min-h-[36px]`}
                       >
                         {news.name}
                       </button>
@@ -110,9 +102,7 @@ export default function Footer({ onNavigate, onSelectProduct, onSelectArticle }:
             </div>
 
             <div className="space-y-1">
-              <h4 className="text-[#FFD700] font-semibold text-[15px] tracking-wider font-serif">
-                关于云岚
-              </h4>
+              <h4 className="text-[#FFD700] font-semibold text-[15px] tracking-wider font-serif">关于云岚</h4>
               <ul className="space-y-0.5 text-[13px]">
                 {[
                   { name: '品牌简介', page: 'brand-intro' },
@@ -129,7 +119,7 @@ export default function Footer({ onNavigate, onSelectProduct, onSelectArticle }:
                           navigate(path);
                           if (onNavigate) onNavigate(item.page as any);
                         }}
-                        className={`${linkClass(path)} text-center`}
+                        className={`${linkClass(path)} min-h-[36px]`}
                       >
                         {item.name}
                       </button>
@@ -140,16 +130,16 @@ export default function Footer({ onNavigate, onSelectProduct, onSelectArticle }:
             </div>
           </div>
 
-          <div className="pt-1.5 border-t border-white/10">
-            <div className="flex items-center justify-center space-x-1 text-[#FFD700]">
-              <Phone className="w-3 h-3" />
-              <span className="text-xs xs:text-sm font-bold font-mono tracking-wider">400-000-0000（概念演示）</span>
+          <div className="pt-2 border-t border-white/10">
+            <div className="flex items-center justify-center space-x-1.5 text-[#FFD700]">
+              <Phone className="w-3.5 h-3.5" />
+              <span className="text-sm font-bold font-mono tracking-wider">400-800-0000</span>
             </div>
           </div>
         </div>
 
         {/* Desktop Footer Layout */}
-        <div className="hidden md:grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8 pb-12 border-b border-white/10 items-start">
+        <div className="hidden md:grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8 pb-12 border-b border-white/10 items-start text-left">
           <div className="space-y-4">
             <div
               className="flex items-center space-x-3 cursor-pointer group"
@@ -167,12 +157,10 @@ export default function Footer({ onNavigate, onSelectProduct, onSelectArticle }:
           </div>
 
           <div className="space-y-4">
-            <h4 className="text-[#FFD700] font-semibold text-[20px] tracking-wider font-serif">
-              臻品系列
-            </h4>
-            <ul className="space-y-2 text-[17px]">
+            <h4 className="text-[#FFD700] font-semibold text-[18px] tracking-wider font-serif">臻品系列</h4>
+            <ul className="space-y-1.5 text-[16px]">
               {[
-                { name: '青溪石斛精粹原浆', id: 'dendrobium' },
+                { name: '青溪石斛精粹原液', id: 'dendrobium' },
                 { name: '云岚臻萃破壁粉', id: 'ganoderma' }
               ].map((prod) => (
                 <li key={prod.name}>
@@ -191,10 +179,8 @@ export default function Footer({ onNavigate, onSelectProduct, onSelectArticle }:
           </div>
 
           <div className="space-y-4">
-            <h4 className="text-[#FFD700] font-semibold text-[20px] tracking-wider font-serif">
-              品牌动态
-            </h4>
-            <ul className="space-y-2 text-[17px]">
+            <h4 className="text-[#FFD700] font-semibold text-[18px] tracking-wider font-serif">品牌动态</h4>
+            <ul className="space-y-1.5 text-[16px]">
               {[
                 { name: '社会公益', id: 'charity' },
                 { name: '溯源活动', id: 'traceability' },
@@ -219,10 +205,8 @@ export default function Footer({ onNavigate, onSelectProduct, onSelectArticle }:
           </div>
 
           <div className="space-y-4">
-            <h4 className="text-[#FFD700] font-semibold text-[20px] tracking-wider font-serif">
-              关于云岚
-            </h4>
-            <ul className="space-y-2 text-[17px]">
+            <h4 className="text-[#FFD700] font-semibold text-[18px] tracking-wider font-serif">关于云岚</h4>
+            <ul className="space-y-1.5 text-[16px]">
               {[
                 { name: '品牌简介', page: 'brand-intro' },
                 { name: '全球原料', page: 'ingredients' },
@@ -249,22 +233,20 @@ export default function Footer({ onNavigate, onSelectProduct, onSelectArticle }:
           </div>
 
           <div className="space-y-4">
-            <h4 className="text-[#FFD700] font-semibold text-[20px] tracking-wider font-serif">
-              演示联系
-            </h4>
+            <h4 className="text-[#FFD700] font-semibold text-[18px] tracking-wider font-serif">咨询热线</h4>
             <div className="flex items-center space-x-3 text-[#FFD700] pt-1">
               <Phone className="w-5 h-5 shrink-0" />
               <div className="space-y-0.5">
-                <span className="text-xs text-white/60 block font-serif">概念展示专线（非真实电话）</span>
-                <span className="text-lg font-bold font-mono tracking-wider">400-000-0000</span>
+                <span className="text-xs text-white/70 block font-serif">品鉴与合作热线</span>
+                <span className="text-lg font-bold font-mono tracking-wider">400-800-0000</span>
               </div>
             </div>
           </div>
         </div>
 
-        <div className="pt-8 flex items-center justify-center text-center text-xs text-white/65">
+        <div className="pt-6 flex items-center justify-center text-center text-xs text-white/70">
           <p className="font-serif tracking-widest">
-            © {currentYear} 云岚本草 YUNLAN HERBAL &nbsp;|&nbsp; 概念展示模板 · 仅作视觉与前端结构演示
+            © {currentYear} 云岚本草 YUNLAN HERBAL · 品牌视觉概念站
           </p>
         </div>
       </div>

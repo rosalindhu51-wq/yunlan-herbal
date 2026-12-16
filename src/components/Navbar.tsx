@@ -207,14 +207,14 @@ export default function Navbar({ onNavigate, onSelectArticle }: NavbarProps) {
             })}
           </div>
 
-          {/* Mobile menu button */}
+          {/* Mobile menu button (44x44 touch target) */}
           <div className="md:hidden flex items-center">
             <button
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-              className="p-1.5 rounded-md text-white hover:text-[#FFD700] hover:bg-[#0a351c] focus:outline-none cursor-pointer"
+              className="w-11 h-11 flex items-center justify-center rounded-md text-white hover:text-[#FFD700] hover:bg-[#0a351c] focus:outline-none cursor-pointer"
               aria-label="切换导航菜单"
             >
-              {isMobileMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+              {isMobileMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
             </button>
           </div>
         </div>

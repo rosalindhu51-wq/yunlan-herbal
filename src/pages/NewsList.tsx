@@ -2,7 +2,6 @@ import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { PageId } from '../types';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
-import { useSectionScroll } from '../hooks/useSectionScroll';
 
 interface NewsListProps {
   onNavigate: (page: PageId) => void;
@@ -12,18 +11,16 @@ interface NewsListProps {
 export default function NewsList({ onSelectArticle }: NewsListProps) {
   const [currentValleySlide, setCurrentValleySlide] = useState(0);
 
-  useSectionScroll();
-
   const valleySlides = [
     {
       id: 0,
       image: './images/brand-origin.webp',
-      subtitle: '云岚山谷生态生境 · 沉浸式产地风貌展示',
+      subtitle: '云岚山谷生态生境 · 沉浸式产地风貌',
     },
     {
       id: 1,
       image: './images/hero-mountain.webp',
-      subtitle: '晨雾林海微气候 · 自然生长节律示意',
+      subtitle: '晨雾林海微气候 · 自然生长节律',
     },
   ];
 
@@ -45,119 +42,83 @@ export default function NewsList({ onSelectArticle }: NewsListProps) {
   };
 
   return (
-    <div className="pt-0 font-sans select-none animate-fade-in bg-[#2f6f2d]">
+    <div className="pt-0 font-sans bg-[#2f6f2d]">
       <div className="flex flex-col">
 
         {/* 1. 社会公益 */}
         <section
           onClick={() => onSelectArticle('charity')}
-          className="relative h-screen min-h-[600px] w-full overflow-hidden bg-[#2f6f2d] flex items-center justify-start group cursor-pointer"
+          className="relative h-screen min-h-[600px] w-full overflow-hidden bg-[#2f6f2d] flex items-center justify-center group cursor-pointer"
         >
           <div className="absolute inset-0 z-0">
-            <img
-              src="./images/brand-origin.webp"
-              alt="社会公益"
-              className="w-full h-full object-cover transition-transform duration-[8s] group-hover:scale-105"
-            />
-            <div className="absolute inset-0 bg-gradient-to-b from-black/25 via-black/10 to-black/30" />
+            <img src="./images/brand-origin.webp" alt="社会公益" className="w-full h-full object-cover transition-transform duration-[8s] group-hover:scale-105" />
+            <div className="absolute inset-0 bg-gradient-to-b from-black/25 via-black/15 to-black/30" />
           </div>
 
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: false, amount: 0.2 }}
-            transition={{ duration: 0.7 }}
-            className="absolute top-32 sm:top-40 left-1/2 -translate-x-1/2 z-20 text-center px-4 space-y-2 pointer-events-none w-full max-w-4xl"
-          >
-            <h1 className="text-3xl md:text-[42px] font-bold font-serif text-white tracking-[0.08em] drop-shadow">
+          <div className="relative z-20 text-center px-4 space-y-2 pointer-events-none max-w-4xl">
+            <h1 className="text-3xl md:text-[42px] font-bold font-serif text-white tracking-[0.08em] drop-shadow-[0_2px_12px_rgba(0,0,0,0.5)]">
               社会公益
             </h1>
-            <p className="text-base md:text-[20px] font-mono tracking-[0.3em] text-white/90 uppercase font-medium">
+            <p className="text-base md:text-[18px] font-mono tracking-[0.3em] text-white/95 uppercase font-medium drop-shadow">
               SOCIAL WELFARE
             </p>
-            <div className="text-[#FFD700] font-bold font-serif text-lg md:text-[22px] tracking-widest pt-1">
-              社区暖阳公益行（演示）
+            <div className="text-white/95 font-bold font-serif text-lg md:text-[22px] tracking-widest pt-1 drop-shadow">
+              社区暖阳公益行
             </div>
-          </motion.div>
-
-          <div className="absolute right-12 bottom-12 hidden md:flex items-center space-x-3 text-white/50 text-xs tracking-widest font-mono z-20">
-            <span>01</span>
-            <div className="w-12 h-[1px] bg-white/30" />
-            <span>04</span>
           </div>
         </section>
 
         {/* 2. 溯源活动 */}
         <section
           onClick={() => onSelectArticle('traceability')}
-          className="relative h-screen min-h-[600px] w-full overflow-hidden bg-[#2f6f2d] flex items-center justify-start group cursor-pointer"
+          className="relative h-screen min-h-[600px] w-full overflow-hidden bg-[#2f6f2d] flex items-center justify-center group cursor-pointer"
         >
           <div className="absolute inset-0 z-0">
-            <img
-              src="./images/hero-mountain.webp"
-              alt="溯源活动"
-              className="w-full h-full object-cover transition-transform duration-[8s] group-hover:scale-105"
-            />
-            <div className="absolute inset-0 bg-gradient-to-b from-black/25 via-black/10 to-black/30" />
+            <img src="./images/hero-mountain.webp" alt="溯源活动" className="w-full h-full object-cover transition-transform duration-[8s] group-hover:scale-105" />
+            <div className="absolute inset-0 bg-gradient-to-b from-black/25 via-black/15 to-black/30" />
           </div>
 
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: false, amount: 0.2 }}
-            transition={{ duration: 0.7 }}
-            className="absolute top-32 sm:top-40 left-1/2 -translate-x-1/2 z-20 text-center px-4 space-y-2 pointer-events-none w-full max-w-4xl"
-          >
-            <h1 className="text-3xl md:text-[42px] font-bold font-serif text-white tracking-[0.08em] drop-shadow">
+          <div className="relative z-20 text-center px-4 space-y-2 pointer-events-none max-w-4xl">
+            <h2 className="text-3xl md:text-[42px] font-bold font-serif text-white tracking-[0.08em] drop-shadow-[0_2px_12px_rgba(0,0,0,0.5)]">
               溯源活动
-            </h1>
-            <p className="text-base md:text-[20px] font-mono tracking-[0.3em] text-white/90 uppercase font-medium">
+            </h2>
+            <p className="text-base md:text-[18px] font-mono tracking-[0.3em] text-white/95 uppercase font-medium drop-shadow">
               TRACEABILITY ACTIVITY
             </p>
-          </motion.div>
-
-          <div className="absolute right-12 bottom-12 hidden md:flex items-center space-x-3 text-white/50 text-xs tracking-widest font-mono z-20">
-            <span>02</span>
-            <div className="w-12 h-[1px] bg-white/30" />
-            <span>04</span>
           </div>
         </section>
 
         {/* 3. 云岚山谷生态轮播 */}
-        <section className="relative h-screen min-h-[600px] w-full overflow-hidden bg-[#2f6f2d] flex items-center justify-start group select-none">
+        <section className="relative h-screen min-h-[600px] w-full overflow-hidden bg-[#2f6f2d] flex items-center justify-center group">
           <AnimatePresence mode="wait">
             <motion.div
               key={currentValleySlide}
-              initial={{ opacity: 0, scale: 1.02 }}
-              animate={{ opacity: 1, scale: 1 }}
-              exit={{ opacity: 0, scale: 0.98 }}
-              transition={{ duration: 0.7, ease: 'easeInOut' }}
+              initial={{ opacity: 0.25 }}
+              animate={{ opacity: 1 }}
+              exit={{ opacity: 0.25 }}
+              transition={{ duration: 0.5 }}
               className="absolute inset-0 w-full h-full z-0"
             >
-              <img
-                src={valleySlides[currentValleySlide].image}
-                alt="云岚山谷溯源"
-                className="w-full h-full object-cover"
-              />
-              <div className="absolute inset-0 bg-gradient-to-b from-black/25 via-black/10 to-black/30" />
+              <img src={valleySlides[currentValleySlide].image} alt="云岚山谷溯源" className="w-full h-full object-cover" />
+              <div className="absolute inset-0 bg-gradient-to-b from-black/25 via-black/15 to-black/30" />
             </motion.div>
           </AnimatePresence>
 
-          <div className="absolute top-32 sm:top-40 left-1/2 -translate-x-1/2 z-20 text-center px-4 space-y-2 pointer-events-none w-full max-w-4xl">
-            <h1 className="text-[28px] md:text-[36px] font-bold font-serif text-white tracking-[0.08em] drop-shadow">
+          <div className="relative z-20 text-center px-4 space-y-2 pointer-events-none max-w-4xl">
+            <h2 className="text-[28px] md:text-[36px] font-bold font-serif text-white tracking-[0.08em] drop-shadow-[0_2px_12px_rgba(0,0,0,0.5)]">
               云岚山谷生态探访
-            </h1>
-            <p className="text-sm md:text-[18px] font-mono tracking-[0.28em] text-white/90 uppercase font-medium">
+            </h2>
+            <p className="text-sm md:text-[18px] font-mono tracking-[0.28em] text-white/95 uppercase font-medium drop-shadow">
               YUNLAN VALLEY TRACEABILITY
             </p>
-            <div className="text-[#FFD700] font-bold font-serif text-base sm:text-lg tracking-widest pt-1">
+            <div className="text-white/95 font-bold font-serif text-base sm:text-lg tracking-widest pt-1 drop-shadow">
               {valleySlides[currentValleySlide].subtitle}
             </div>
           </div>
 
           <button
             onClick={handlePrevSlide}
-            className="absolute left-4 sm:left-8 top-1/2 -translate-y-1/2 z-30 w-11 h-11 rounded-full bg-black/45 text-white hover:bg-white hover:text-gray-900 backdrop-blur-md border border-white/20 flex items-center justify-center transition-all cursor-pointer shadow-lg"
+            className="absolute left-4 sm:left-8 top-1/2 -translate-y-1/2 z-30 w-11 h-11 rounded-full bg-black/40 text-white hover:bg-[#3c8639] backdrop-blur-md border border-white/25 flex items-center justify-center cursor-pointer shadow-lg"
             aria-label="上一张照片"
           >
             <ChevronLeft className="w-6 h-6" />
@@ -165,7 +126,7 @@ export default function NewsList({ onSelectArticle }: NewsListProps) {
 
           <button
             onClick={handleNextSlide}
-            className="absolute right-4 sm:right-8 top-1/2 -translate-y-1/2 z-30 w-11 h-11 rounded-full bg-black/45 text-white hover:bg-white hover:text-gray-900 backdrop-blur-md border border-white/20 flex items-center justify-center transition-all cursor-pointer shadow-lg"
+            className="absolute right-4 sm:right-8 top-1/2 -translate-y-1/2 z-30 w-11 h-11 rounded-full bg-black/40 text-white hover:bg-[#3c8639] backdrop-blur-md border border-white/25 flex items-center justify-center cursor-pointer shadow-lg"
             aria-label="下一张照片"
           >
             <ChevronRight className="w-6 h-6" />
@@ -177,53 +138,31 @@ export default function NewsList({ onSelectArticle }: NewsListProps) {
                 key={idx}
                 onClick={() => setCurrentValleySlide(idx)}
                 className={`h-2.5 rounded-full transition-all duration-300 cursor-pointer ${
-                  currentValleySlide === idx ? 'w-8 bg-white' : 'w-2.5 bg-white/40 hover:bg-white/70'
+                  currentValleySlide === idx ? 'w-8 bg-white' : 'w-2.5 bg-white/45 hover:bg-white/75'
                 }`}
                 aria-label={`查看第 ${idx + 1} 张`}
               />
             ))}
-          </div>
-
-          <div className="absolute right-12 bottom-12 hidden md:flex items-center space-x-3 text-white/50 text-xs tracking-widest font-mono z-20">
-            <span>03</span>
-            <div className="w-12 h-[1px] bg-white/30" />
-            <span>04</span>
           </div>
         </section>
 
         {/* 4. 口碑见证 */}
         <section
           onClick={() => onSelectArticle('reviews')}
-          className="relative h-screen min-h-[600px] w-full overflow-hidden bg-[#2f6f2d] flex items-center justify-start group cursor-pointer"
+          className="relative h-screen min-h-[600px] w-full overflow-hidden bg-[#2f6f2d] flex items-center justify-center group cursor-pointer"
         >
           <div className="absolute inset-0 z-0">
-            <img
-              src="./images/brand-museum.webp"
-              alt="口碑见证"
-              className="w-full h-full object-cover transition-transform duration-[8s] group-hover:scale-105"
-            />
-            <div className="absolute inset-0 bg-gradient-to-b from-black/25 via-black/10 to-black/30" />
+            <img src="./images/brand-museum.webp" alt="口碑见证" className="w-full h-full object-cover transition-transform duration-[8s] group-hover:scale-105" />
+            <div className="absolute inset-0 bg-gradient-to-b from-black/25 via-black/20 to-black/35" />
           </div>
 
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: false, amount: 0.2 }}
-            transition={{ duration: 0.7 }}
-            className="absolute top-32 sm:top-40 left-1/2 -translate-x-1/2 z-20 text-center px-4 space-y-2 pointer-events-none w-full max-w-4xl"
-          >
-            <h1 className="text-3xl md:text-[42px] font-bold font-serif text-white tracking-[0.08em] drop-shadow">
+          <div className="relative z-20 text-center px-4 space-y-2 pointer-events-none max-w-4xl">
+            <h2 className="text-3xl md:text-[42px] font-bold font-serif text-white tracking-[0.08em] drop-shadow-[0_2px_12px_rgba(0,0,0,0.5)]">
               口碑见证
-            </h1>
-            <p className="text-base md:text-[20px] font-mono tracking-[0.3em] text-white/90 uppercase font-medium">
+            </h2>
+            <p className="text-base md:text-[18px] font-mono tracking-[0.3em] text-white/95 uppercase font-medium drop-shadow">
               WORD-OF-MOUTH TESTIMONY
             </p>
-          </motion.div>
-
-          <div className="absolute right-12 bottom-12 hidden md:flex items-center space-x-3 text-white/50 text-xs tracking-widest font-mono z-20">
-            <span>04</span>
-            <div className="w-12 h-[1px] bg-white/30" />
-            <span>04</span>
           </div>
         </section>
 
