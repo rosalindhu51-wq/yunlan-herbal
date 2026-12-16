@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="none">
+  <circle cx="80" cy="80" r="72" stroke="#C99E32" stroke-width="2.5" stroke-dasharray="6 3"/>
+  <circle cx="80" cy="80" r="62" stroke="#C99E32" stroke-width="1.2" stroke-opacity="0.75"/>
+  <rect x="44" y="44" width="72" height="72" rx="14" stroke="#C99E32" stroke-width="1.8" fill="#173221" fill-opacity="0.72"/>
+  <text x="80" y="75" text-anchor="middle" fill="#F5DE93" font-family="'Noto Serif SC', 'Source Han Serif SC', serif" font-size="18" font-weight="700" letter-spacing="2">云岚</text>
+  <text x="80" y="98" text-anchor="middle" fill="#F5DE93" font-family="'Noto Serif SC', 'Source Han Serif SC', serif" font-size="18" font-weight="700" letter-spacing="2">优选</text>
+  <text x="80" y="132" text-anchor="middle" fill="#E6C973" font-family="'Montserrat', Arial, sans-serif" font-size="8.5" font-weight="600" letter-spacing="2">ORIGIN SELECTED</text>
+</svg>
