@@ -136,7 +136,7 @@ export default function NewsDetail({ articleId, onNavigate }: NewsDetailProps) {
     <div className="pt-0 font-sans select-none animate-fade-in bg-white pb-16">
 
       {/* 1. THEME BANNER */}
-      <section className={`relative w-full overflow-hidden bg-black flex items-center justify-center text-center transition-all duration-500 ${activeGallery ? 'h-[480px]' : 'h-[68vh] sm:h-[80vh] min-h-[500px]'}`}>
+      <section className={`relative w-full overflow-hidden bg-[#2f6f2d] flex items-center justify-center text-center transition-all duration-500 ${activeGallery ? 'h-[480px]' : 'h-[68vh] sm:h-[80vh] min-h-[500px]'}`}>
         <div className="absolute inset-0 z-0">
           <img
             src={
@@ -151,7 +151,7 @@ export default function NewsDetail({ articleId, onNavigate }: NewsDetailProps) {
             alt={activeGallery ? currentGalleryData?.title : currentArticleId}
             className="w-full h-full object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-black/75" />
+          <div className="absolute inset-0 bg-gradient-to-b from-black/25 via-black/15 to-black/35" />
         </div>
 
         <motion.div
@@ -302,7 +302,7 @@ export default function NewsDetail({ articleId, onNavigate }: NewsDetailProps) {
                         className="absolute inset-0 w-full h-full"
                       >
                         <img src={charitySlides[currentCharitySlide].image} alt={charitySlides[currentCharitySlide].title} className="w-full h-full object-cover" />
-                        <div className="absolute inset-0 bg-gradient-to-r from-black/75 via-black/40 to-transparent" />
+                        <div className="absolute inset-0 bg-gradient-to-r from-black/45 via-black/15 to-transparent" />
                       </motion.div>
                     </AnimatePresence>
 
@@ -399,7 +399,7 @@ export default function NewsDetail({ articleId, onNavigate }: NewsDetailProps) {
                         className="absolute inset-0 w-full h-full"
                       >
                         <img src={valleySlides[currentValleySlide].image} alt={valleySlides[currentValleySlide].title} className="w-full h-full object-cover" />
-                        <div className="absolute inset-0 bg-gradient-to-r from-black/75 via-black/40 to-transparent" />
+                        <div className="absolute inset-0 bg-gradient-to-r from-black/45 via-black/15 to-transparent" />
                       </motion.div>
                     </AnimatePresence>
 

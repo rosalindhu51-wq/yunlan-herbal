@@ -15,10 +15,10 @@ export default function TraceabilityFactory({ onNavigate }: TraceabilityFactoryP
   }, []);
 
   return (
-    <div className="font-sans select-none bg-black text-white min-h-screen">
+    <div className="font-sans select-none bg-[#2f6f2d] text-white min-h-screen">
 
       {/* BANNER 1: 品质与认证体系 */}
-      <section className="relative h-screen min-h-[600px] w-full overflow-hidden flex flex-col items-center justify-center text-center bg-black px-4">
+      <section className="relative h-screen min-h-[600px] w-full overflow-hidden flex flex-col items-center justify-center text-center bg-[#2f6f2d] px-4">
         <div className="absolute inset-0 z-0">
           <img
             src="./images/brand-craft.webp"
@@ -27,7 +27,7 @@ export default function TraceabilityFactory({ onNavigate }: TraceabilityFactoryP
             loading="eager"
             decoding="async"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/45 to-black/75" />
+          <div className="absolute inset-0 bg-gradient-to-b from-black/25 via-black/15 to-black/35" />
         </div>
 
         <div className="relative z-10 max-w-3xl mx-auto space-y-4">
@@ -55,7 +55,7 @@ export default function TraceabilityFactory({ onNavigate }: TraceabilityFactoryP
       </section>
 
       {/* BANNER 2: 技术研发与专利结构示例 */}
-      <section className="relative h-screen min-h-[600px] w-full overflow-hidden flex flex-col items-center justify-center text-center bg-black px-4">
+      <section className="relative h-screen min-h-[600px] w-full overflow-hidden flex flex-col items-center justify-center text-center bg-[#2f6f2d] px-4">
         <div className="absolute inset-0 z-0">
           <img
             src="./images/herb-ingredients.webp"
@@ -64,7 +64,7 @@ export default function TraceabilityFactory({ onNavigate }: TraceabilityFactoryP
             loading="eager"
             decoding="async"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-black/65 via-black/50 to-black/80" />
+          <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-black/20 to-black/40" />
         </div>
 
         <div className="relative z-10 max-w-4xl mx-auto space-y-6">

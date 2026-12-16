@@ -29,10 +29,10 @@ export default function LanmengBaseDetail({ onNavigate, onSelectArticle }: Lanme
     <div className="pt-0 font-sans select-none animate-fade-in bg-[#FAF8F5] min-h-screen pb-20">
 
       {/* HERO BANNER */}
-      <section className="relative h-[60vh] min-h-[420px] w-full overflow-hidden bg-black flex items-center justify-center text-center">
+      <section className="relative h-[60vh] min-h-[420px] w-full overflow-hidden bg-[#2f6f2d] flex items-center justify-center text-center">
         <div className="absolute inset-0 z-0">
           <img src="./images/brand-origin.webp" alt="清岚生态谷溯源" className="w-full h-full object-cover" />
-          <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-black/75" />
+          <div className="absolute inset-0 bg-gradient-to-b from-black/25 via-black/15 to-black/35" />
         </div>
 
         <motion.div initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }} className="relative z-10 px-4 max-w-4xl mx-auto space-y-3">

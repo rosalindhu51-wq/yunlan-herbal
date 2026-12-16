@@ -74,10 +74,10 @@ export default function Career({}: CareerProps) {
     <div className="select-none bg-[#F9F9FB] min-h-screen font-sans text-gray-800">
 
       {/* Hero Header */}
-      <section className="relative pt-16 pb-14 sm:pt-32 sm:pb-20 bg-black overflow-hidden text-center">
+      <section className="relative pt-16 pb-14 sm:pt-32 sm:pb-20 bg-[#2f6f2d] overflow-hidden text-center">
         <div className="absolute inset-0 z-0">
-          <img src="./images/brand-career.webp" alt="职业发展空间" className="w-full h-full object-cover opacity-85" />
-          <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/45 to-black/75" />
+          <img src="./images/brand-career.webp" alt="职业发展空间" className="w-full h-full object-cover opacity-95" />
+          <div className="absolute inset-0 bg-gradient-to-b from-black/25 via-black/15 to-black/35" />
         </div>
 
         <div className="max-w-4xl mx-auto px-4 relative z-10 space-y-2 sm:space-y-4">

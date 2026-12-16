@@ -63,7 +63,7 @@ export default function Products({ onSelectProduct }: ProductsProps) {
     <div className="font-sans select-none animate-fade-in bg-[#FAF8F5] min-h-screen pb-24">
 
       {/* 1. FIRST SCREEN FULL BANNER AREA */}
-      <section className="relative h-[42vh] md:h-screen w-full overflow-hidden bg-black flex items-center justify-center text-center pt-12 md:pt-16">
+      <section className="relative h-[42vh] md:h-screen w-full overflow-hidden bg-[#2f6f2d] flex items-center justify-center text-center pt-12 md:pt-16">
         <div className="absolute inset-0 z-0">
           <img
             src="./images/herb-ingredients.webp"
@@ -72,7 +72,7 @@ export default function Products({ onSelectProduct }: ProductsProps) {
             loading="eager"
             decoding="async"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-black/55 via-black/40 to-black/65" />
+          <div className="absolute inset-0 bg-gradient-to-b from-black/25 via-black/15 to-black/30" />
         </div>
 
         <motion.div
@@ -157,7 +157,7 @@ export default function Products({ onSelectProduct }: ProductsProps) {
 
       {/* 3. CAROUSEL CARD SECTION */}
       <section className="mt-16 md:mt-24 px-4 max-w-7xl mx-auto flex flex-col items-center">
-        <div className="relative w-full max-w-[1000px] h-[400px] sm:h-[540px] rounded-3xl overflow-hidden shadow-2xl border border-gray-200/80 bg-black group">
+        <div className="relative w-full max-w-[1000px] h-[400px] sm:h-[540px] rounded-3xl overflow-hidden shadow-2xl border border-gray-200/80 bg-[#2f6f2d] group">
           <AnimatePresence mode="wait">
             <motion.div
               key={currentSlide}
@@ -172,7 +172,7 @@ export default function Products({ onSelectProduct }: ProductsProps) {
                 alt={carouselCards[currentSlide].title}
                 className="w-full h-full object-cover"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent" />
               <div className="absolute bottom-8 left-6 right-16 text-white text-left space-y-1.5">
                 <span className="text-xs font-mono tracking-widest text-[#FFD700] uppercase">{carouselCards[currentSlide].tag}</span>
                 <h4 className="text-xl sm:text-2xl font-serif font-bold">{carouselCards[currentSlide].title}</h4>

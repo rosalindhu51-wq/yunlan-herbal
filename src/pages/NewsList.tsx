@@ -45,13 +45,13 @@ export default function NewsList({ onSelectArticle }: NewsListProps) {
   };
 
   return (
-    <div className="pt-0 font-sans select-none animate-fade-in bg-black">
+    <div className="pt-0 font-sans select-none animate-fade-in bg-[#2f6f2d]">
       <div className="flex flex-col">
 
         {/* 1. 社会公益 */}
         <section
           onClick={() => onSelectArticle('charity')}
-          className="relative h-screen min-h-[600px] w-full overflow-hidden bg-black flex items-center justify-start group cursor-pointer"
+          className="relative h-screen min-h-[600px] w-full overflow-hidden bg-[#2f6f2d] flex items-center justify-start group cursor-pointer"
         >
           <div className="absolute inset-0 z-0">
             <img
@@ -59,7 +59,7 @@ export default function NewsList({ onSelectArticle }: NewsListProps) {
               alt="社会公益"
               className="w-full h-full object-cover transition-transform duration-[8s] group-hover:scale-105"
             />
-            <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/35 to-black/70" />
+            <div className="absolute inset-0 bg-gradient-to-b from-black/25 via-black/10 to-black/30" />
           </div>
 
           <motion.div
@@ -90,7 +90,7 @@ export default function NewsList({ onSelectArticle }: NewsListProps) {
         {/* 2. 溯源活动 */}
         <section
           onClick={() => onSelectArticle('traceability')}
-          className="relative h-screen min-h-[600px] w-full overflow-hidden bg-black flex items-center justify-start group cursor-pointer"
+          className="relative h-screen min-h-[600px] w-full overflow-hidden bg-[#2f6f2d] flex items-center justify-start group cursor-pointer"
         >
           <div className="absolute inset-0 z-0">
             <img
@@ -98,7 +98,7 @@ export default function NewsList({ onSelectArticle }: NewsListProps) {
               alt="溯源活动"
               className="w-full h-full object-cover transition-transform duration-[8s] group-hover:scale-105"
             />
-            <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/35 to-black/70" />
+            <div className="absolute inset-0 bg-gradient-to-b from-black/25 via-black/10 to-black/30" />
           </div>
 
           <motion.div
@@ -124,7 +124,7 @@ export default function NewsList({ onSelectArticle }: NewsListProps) {
         </section>
 
         {/* 3. 云岚山谷生态轮播 */}
-        <section className="relative h-screen min-h-[600px] w-full overflow-hidden bg-black flex items-center justify-start group select-none">
+        <section className="relative h-screen min-h-[600px] w-full overflow-hidden bg-[#2f6f2d] flex items-center justify-start group select-none">
           <AnimatePresence mode="wait">
             <motion.div
               key={currentValleySlide}
@@ -139,7 +139,7 @@ export default function NewsList({ onSelectArticle }: NewsListProps) {
                 alt="云岚山谷溯源"
                 className="w-full h-full object-cover"
               />
-              <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/30 to-black/70" />
+              <div className="absolute inset-0 bg-gradient-to-b from-black/25 via-black/10 to-black/30" />
             </motion.div>
           </AnimatePresence>
 
@@ -194,7 +194,7 @@ export default function NewsList({ onSelectArticle }: NewsListProps) {
         {/* 4. 口碑见证 */}
         <section
           onClick={() => onSelectArticle('reviews')}
-          className="relative h-screen min-h-[600px] w-full overflow-hidden bg-black flex items-center justify-start group cursor-pointer"
+          className="relative h-screen min-h-[600px] w-full overflow-hidden bg-[#2f6f2d] flex items-center justify-start group cursor-pointer"
         >
           <div className="absolute inset-0 z-0">
             <img
@@ -202,7 +202,7 @@ export default function NewsList({ onSelectArticle }: NewsListProps) {
               alt="口碑见证"
               className="w-full h-full object-cover transition-transform duration-[8s] group-hover:scale-105"
             />
-            <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/35 to-black/75" />
+            <div className="absolute inset-0 bg-gradient-to-b from-black/25 via-black/10 to-black/30" />
           </div>
 
           <motion.div

@@ -68,10 +68,10 @@ export default function Museum({ onNavigate }: MuseumProps) {
   ];
 
   return (
-    <div className="select-none bg-black min-h-screen font-sans text-white">
+    <div className="select-none bg-[#2f6f2d] min-h-screen font-sans text-white">
 
       {/* 页面 1: 品牌空间展厅 */}
-      <section className="relative h-screen min-h-[600px] w-full overflow-hidden flex items-center justify-center text-center bg-black">
+      <section className="relative h-screen min-h-[600px] w-full overflow-hidden flex items-center justify-center text-center bg-[#2f6f2d]">
         <div className="absolute inset-0 z-0">
           <img
             src="./images/brand-museum.webp"
@@ -80,7 +80,7 @@ export default function Museum({ onNavigate }: MuseumProps) {
             loading="eager"
             decoding="async"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/35 to-black/70" />
+          <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-black/15 to-black/30" />
         </div>
 
         <motion.div
@@ -109,7 +109,7 @@ export default function Museum({ onNavigate }: MuseumProps) {
       </section>
 
       {/* 页面 2: 主题标语 */}
-      <section className="relative h-screen min-h-[600px] w-full overflow-hidden flex flex-col justify-end items-center text-center bg-black pb-16 sm:pb-24 md:pb-28">
+      <section className="relative h-screen min-h-[600px] w-full overflow-hidden flex flex-col justify-end items-center text-center bg-[#2f6f2d] pb-16 sm:pb-24 md:pb-28">
         <div className="absolute inset-0 z-0">
           <img
             src="./images/hero-mountain.webp"
@@ -118,7 +118,7 @@ export default function Museum({ onNavigate }: MuseumProps) {
             loading="eager"
             decoding="async"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-black/35" />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-black/15" />
         </div>
 
         <motion.div
@@ -141,7 +141,7 @@ export default function Museum({ onNavigate }: MuseumProps) {
       {spaces.map((sp) => (
         <section
           key={sp.title}
-          className={`relative h-screen min-h-[600px] w-full overflow-hidden flex items-center bg-black px-6 sm:px-16 md:px-24 ${
+          className={`relative h-screen min-h-[600px] w-full overflow-hidden flex items-center bg-[#2f6f2d] px-6 sm:px-16 md:px-24 ${
             sp.align === 'right' ? 'justify-end text-right' : 'justify-start text-left'
           }`}
         >
@@ -156,8 +156,8 @@ export default function Museum({ onNavigate }: MuseumProps) {
             <div
               className={`absolute inset-0 ${
                 sp.align === 'right'
-                  ? 'bg-gradient-to-l from-black/80 via-black/40 to-black/20'
-                  : 'bg-gradient-to-r from-black/80 via-black/40 to-black/20'
+                  ? 'bg-gradient-to-l from-black/45 via-black/15 to-transparent'
+                  : 'bg-gradient-to-r from-black/45 via-black/15 to-transparent'
               }`}
             />
           </div>

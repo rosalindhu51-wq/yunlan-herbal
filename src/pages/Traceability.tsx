@@ -64,17 +64,17 @@ export default function Traceability({ onNavigate }: TraceabilityProps) {
   ];
 
   return (
-    <div className="font-sans select-none bg-black text-white min-h-screen">
+    <div className="font-sans select-none bg-[#2f6f2d] text-white min-h-screen">
 
       {/* BANNER 1 */}
-      <section className="relative h-screen min-h-[600px] w-full overflow-hidden flex flex-col items-center justify-center text-center bg-black">
+      <section className="relative h-screen min-h-[600px] w-full overflow-hidden flex flex-col items-center justify-center text-center bg-[#2f6f2d]">
         <div className="absolute inset-0 z-0">
           <img
             src="./images/brand-craft.webp"
             alt="现代工艺实验室"
-            className="w-full h-full object-cover opacity-90 scale-105"
+            className="w-full h-full object-cover opacity-95 scale-105"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-black/55 via-black/40 to-black/75" />
+          <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-black/15 to-black/35" />
         </div>
 
         <div className="relative z-10 px-4 max-w-4xl mx-auto flex flex-col items-center justify-center text-center space-y-4">
@@ -88,14 +88,14 @@ export default function Traceability({ onNavigate }: TraceabilityProps) {
       </section>
 
       {/* BANNER 2 */}
-      <section className="relative h-screen min-h-[600px] w-full overflow-hidden flex flex-col justify-end items-center text-center bg-black pb-16 sm:pb-24 md:pb-28">
+      <section className="relative h-screen min-h-[600px] w-full overflow-hidden flex flex-col justify-end items-center text-center bg-[#2f6f2d] pb-16 sm:pb-24 md:pb-28">
         <div className="absolute inset-0 z-0">
           <img
             src="./images/brand-museum.webp"
             alt="东方空间长廊"
-            className="w-full h-full object-cover opacity-95"
+            className="w-full h-full object-cover opacity-100"
           />
-          <div className="absolute inset-0 bg-black/35" />
+          <div className="absolute inset-0 bg-black/15" />
         </div>
 
         <div className="relative z-10 px-6 max-w-4xl mx-auto text-center space-y-2 bg-black/45 backdrop-blur-md p-6 sm:p-8 rounded-2xl border border-white/20">

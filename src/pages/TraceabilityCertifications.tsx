@@ -12,14 +12,14 @@ export default function TraceabilityCertifications({ onNavigate }: TraceabilityC
 
   return (
     <div className="pt-20 font-sans select-none bg-[#F9F9F9] min-h-screen pb-20">
-      <section className="relative h-[450px] w-full overflow-hidden flex items-center justify-center text-center bg-black">
+      <section className="relative h-[450px] w-full overflow-hidden flex items-center justify-center text-center bg-[#2f6f2d]">
         <div className="absolute inset-0 z-0">
           <img
             src="./images/brand-craft.webp"
             alt="品质标准背景"
-            className="w-full h-full object-cover opacity-80"
+            className="w-full h-full object-cover opacity-95"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-[#3c8639]/40" />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-black/10 to-[#3c8639]/25" />
         </div>
 
         <div className="relative z-10 px-4 max-w-4xl mx-auto space-y-4">

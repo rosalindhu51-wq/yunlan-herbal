@@ -157,7 +157,7 @@ export default function Ingredients({ anchor }: IngredientsProps) {
                       alt={ingredientsSlides[currentSlide].title}
                       className="w-full h-full object-cover select-none pointer-events-none"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-l from-black/75 via-black/40 to-transparent" />
+                    <div className="absolute inset-0 bg-gradient-to-l from-black/45 via-black/15 to-transparent" />
 
                     <div className="absolute right-4 sm:right-6 md:right-8 top-1/2 -translate-y-1/2 w-[88%] sm:w-[70%] md:w-[48%] z-20 flex flex-col justify-center text-left">
                       <h2 className="font-serif font-bold text-white text-lg sm:text-2xl md:text-[32px] tracking-widest leading-tight mb-2 sm:mb-3 drop-shadow">

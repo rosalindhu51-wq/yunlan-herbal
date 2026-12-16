@@ -270,7 +270,7 @@ export default function BrandIntro({}: BrandIntroProps) {
       <section id="section-brand-intro" className="relative h-screen w-full bg-[#1A2E22] flex items-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img src="./images/hero-mountain.webp" alt="云岚本草生态底蕴" className="w-full h-full object-cover" />
-          <div className="absolute inset-0 bg-black/25" />
+          <div className="absolute inset-0 bg-black/10" />
         </div>
 
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full flex justify-start">
@@ -307,7 +307,7 @@ export default function BrandIntro({}: BrandIntroProps) {
       </section>
 
       {/* SECTION 2: HERB CUSTODIANS */}
-      <section id="section-custodians" className="relative h-screen min-h-[650px] w-full bg-black overflow-hidden flex items-center justify-between">
+      <section id="section-custodians" className="relative h-screen min-h-[650px] w-full bg-[#2f6f2d] overflow-hidden flex items-center justify-between">
         <div className="absolute inset-0 z-0">
           <AnimatePresence mode="wait">
             <motion.div
@@ -318,8 +318,8 @@ export default function BrandIntro({}: BrandIntroProps) {
               transition={{ duration: 0.6 }}
               className="absolute inset-0"
             >
-              <img src={currentChar.bgImage} alt={currentChar.name} className="w-full h-full object-cover opacity-95" />
-              <div className="absolute inset-0 bg-gradient-to-r from-black/75 via-black/40 to-black/25" />
+              <img src={currentChar.bgImage} alt={currentChar.name} className="w-full h-full object-cover opacity-100" />
+              <div className="absolute inset-0 bg-gradient-to-r from-black/35 via-black/10 to-transparent" />
             </motion.div>
           </AnimatePresence>
         </div>

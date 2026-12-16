@@ -103,17 +103,17 @@ export default function Home({ onNavigate, anchor }: HomeProps) {
       {/* -------------------- SECTION 1: HERO BANNER -------------------- */}
       <section
         id="intro"
-        className="relative h-screen min-h-[600px] w-full overflow-hidden flex items-center justify-center text-center bg-black"
+        className="relative h-screen min-h-[600px] w-full overflow-hidden flex items-center justify-center text-center bg-[#2f6f2d]"
       >
         <div className="absolute inset-0 z-0">
           <img
             src="./images/hero-mountain.webp"
-            alt="云岚山脉晨雾景观"
+            alt="云岚山脉晨光山景"
             className="w-full h-full object-cover scale-105"
             loading="eager"
             decoding="async"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-black/45 via-black/35 to-black/65" />
+          <div className="absolute inset-0 bg-gradient-to-b from-black/15 via-black/10 to-black/25" />
         </div>
 
         <motion.div
@@ -121,20 +121,20 @@ export default function Home({ onNavigate, anchor }: HomeProps) {
           whileInView="visible"
           viewport={{ once: false, amount: 0.2 }}
           variants={homeContainerVariants}
-          className="relative z-10 px-4 max-w-4xl mx-auto space-y-4 md:space-y-6"
+          className="relative z-10 px-4 max-w-6xl mx-auto space-y-4 md:space-y-6"
         >
           <motion.h1
             variants={homeItemVariants}
-            className="text-[36px] md:text-[66px] font-extrabold text-white tracking-[0.18em] font-serif leading-tight drop-shadow-[0_3px_12px_rgba(0,0,0,0.45)]"
+            className="text-[36px] md:text-[46px] lg:text-[56px] xl:text-[64px] font-extrabold text-white tracking-[0.14em] font-serif leading-tight drop-shadow-[0_3px_14px_rgba(0,0,0,0.45)] md:whitespace-nowrap"
           >
             <span className="block md:hidden">聚山野灵粹</span>
             <span className="block md:hidden">养日常清宁</span>
-            <span className="hidden md:block">聚山野灵粹 · 养日常清宁</span>
+            <span className="hidden md:inline">聚山野灵粹·养日常清宁</span>
           </motion.h1>
 
           <motion.p
             variants={homeItemVariants}
-            className="text-[18px] md:text-[30px] text-white/95 font-serif font-light tracking-[0.22em] leading-relaxed max-w-3xl mx-auto drop-shadow"
+            className="text-[18px] md:text-[28px] text-white font-serif font-light tracking-[0.22em] leading-relaxed max-w-4xl mx-auto drop-shadow-[0_2px_10px_rgba(0,0,0,0.45)]"
           >
             来自云岚生态山脉的东方本草灵感
           </motion.p>
@@ -162,7 +162,7 @@ export default function Home({ onNavigate, anchor }: HomeProps) {
       {/* -------------------- SECTION 2: 4-IMAGE INFINITE CAROUSEL -------------------- */}
       <section
         id="ingredients"
-        className="relative h-screen min-h-[600px] w-full overflow-hidden bg-black cursor-pointer group"
+        className="relative h-screen min-h-[600px] w-full overflow-hidden bg-[#2f6f2d] cursor-pointer group"
         onMouseEnter={() => setIsPaused1(true)}
         onMouseLeave={() => setIsPaused1(false)}
         onClick={() => onNavigate('ingredients', `${currentSlide1}`)}
@@ -181,13 +181,13 @@ export default function Home({ onNavigate, anchor }: HomeProps) {
               alt={slides1[currentSlide1].title}
               className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-black/30" />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-black/10" />
 
             <div className="absolute inset-x-0 bottom-24 flex flex-col items-center justify-center text-center px-4 max-w-4xl mx-auto text-white z-20">
-              <span className="text-xs font-mono tracking-[0.25em] text-[#FFD700] uppercase mb-2">
+              <span className="text-xs font-mono tracking-[0.25em] text-[#FFD700] uppercase mb-2 drop-shadow">
                 GLOBAL BOTANICAL ORIGINS · 0{currentSlide1 + 1}
               </span>
-              <h2 className="text-[30px] md:text-[42px] font-bold tracking-widest font-serif text-white drop-shadow-lg">
+              <h2 className="text-[30px] md:text-[42px] font-bold tracking-widest font-serif text-white drop-shadow-[0_2px_12px_rgba(0,0,0,0.5)]">
                 {slides1[currentSlide1].title}
               </h2>
             </div>
@@ -236,7 +236,7 @@ export default function Home({ onNavigate, anchor }: HomeProps) {
       <section
         id="traceability"
         onClick={() => onNavigate('traceability', 'factory')}
-        className="relative h-screen min-h-[600px] w-full overflow-hidden flex items-center justify-center text-center bg-black cursor-pointer group"
+        className="relative h-screen min-h-[600px] w-full overflow-hidden flex items-center justify-center text-center bg-[#2f6f2d] cursor-pointer group"
       >
         <img
           src="./images/brand-craft.webp"
@@ -245,7 +245,7 @@ export default function Home({ onNavigate, anchor }: HomeProps) {
           loading="eager"
           decoding="async"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/45 to-black/70" />
+        <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-black/15 to-black/30" />
 
         <motion.div
           initial="hidden"
@@ -256,20 +256,20 @@ export default function Home({ onNavigate, anchor }: HomeProps) {
         >
           <motion.h2
             variants={homeItemVariants}
-            className="text-[32px] md:text-[42px] font-bold font-serif text-white tracking-[0.2em] drop-shadow"
+            className="text-[32px] md:text-[42px] font-bold font-serif text-white tracking-[0.2em] drop-shadow-[0_2px_12px_rgba(0,0,0,0.45)]"
           >
             工艺与资质标准
           </motion.h2>
 
           <motion.p
             variants={homeItemVariants}
-            className="text-[16px] md:text-[18px] text-white/95 font-serif font-light tracking-[0.15em] leading-snug md:leading-relaxed max-w-2xl mx-auto whitespace-pre-line text-center drop-shadow"
+            className="text-[16px] md:text-[18px] text-white font-serif font-light tracking-[0.15em] leading-snug md:leading-relaxed max-w-2xl mx-auto whitespace-pre-line text-center drop-shadow-[0_2px_8px_rgba(0,0,0,0.45)]"
           >
             致力于打造透明可查的品质体系{"\n"}以东方匠心，守护健康日常
           </motion.p>
 
           <motion.div variants={homeItemVariants} className="pt-1">
-            <span className="inline-flex items-center justify-center px-8 py-2 bg-white/15 backdrop-blur-sm border border-white/30 rounded-full text-white hover:text-[#FFD700] hover:border-[#FFD700] transition-colors duration-300 text-[14px] font-semibold tracking-[0.2em]">
+            <span className="inline-flex items-center justify-center px-8 py-2 bg-[#3c8639]/75 backdrop-blur-sm border border-white/45 rounded-full text-white hover:bg-[#3c8639] hover:text-[#FFD700] transition-colors duration-300 text-[14px] font-semibold tracking-[0.2em] shadow">
               查看详情
             </span>
           </motion.div>
@@ -289,7 +289,7 @@ export default function Home({ onNavigate, anchor }: HomeProps) {
           loading="eager"
           decoding="async"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/40 to-black/70" />
+        <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-black/15 to-black/30" />
 
         <motion.div
           initial="hidden"
@@ -300,20 +300,20 @@ export default function Home({ onNavigate, anchor }: HomeProps) {
         >
           <motion.h2
             variants={homeItemVariants}
-            className="text-[32px] md:text-[42px] font-bold font-serif text-white tracking-[0.2em] drop-shadow"
+            className="text-[32px] md:text-[42px] font-bold font-serif text-white tracking-[0.2em] drop-shadow-[0_2px_12px_rgba(0,0,0,0.45)]"
           >
             品牌空间展厅
           </motion.h2>
 
           <motion.p
             variants={homeItemVariants}
-            className="text-[16px] md:text-[20px] text-white/95 font-serif font-light tracking-[0.15em] leading-snug md:leading-relaxed max-w-2xl mx-auto drop-shadow"
+            className="text-[16px] md:text-[20px] text-white font-serif font-light tracking-[0.15em] leading-snug md:leading-relaxed max-w-2xl mx-auto drop-shadow-[0_2px_8px_rgba(0,0,0,0.45)]"
           >
             走进云岚本草，看见东方草本美学的来路与去向
           </motion.p>
 
           <motion.div variants={homeItemVariants} className="pt-1">
-            <span className="inline-flex items-center justify-center px-8 py-2 bg-white/15 backdrop-blur-sm border border-white/30 rounded-full text-white hover:text-[#FFD700] hover:border-[#FFD700] transition-colors duration-300 text-[14px] font-semibold tracking-[0.2em]">
+            <span className="inline-flex items-center justify-center px-8 py-2 bg-[#3c8639]/75 backdrop-blur-sm border border-white/45 rounded-full text-white hover:bg-[#3c8639] hover:text-[#FFD700] transition-colors duration-300 text-[14px] font-semibold tracking-[0.2em] shadow">
               查看详情
             </span>
           </motion.div>
@@ -324,7 +324,7 @@ export default function Home({ onNavigate, anchor }: HomeProps) {
       <section
         id="career"
         onClick={() => onNavigate('career')}
-        className="relative h-screen min-h-[600px] w-full overflow-hidden flex items-center justify-center text-center bg-black cursor-pointer group"
+        className="relative h-screen min-h-[600px] w-full overflow-hidden flex items-center justify-center text-center bg-[#2f6f2d] cursor-pointer group"
       >
         <img
           src="./images/brand-career.webp"
@@ -333,7 +333,7 @@ export default function Home({ onNavigate, anchor }: HomeProps) {
           loading="eager"
           decoding="async"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/45 to-black/75" />
+        <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-black/15 to-black/30" />
 
         <motion.div
           initial="hidden"
@@ -344,20 +344,20 @@ export default function Home({ onNavigate, anchor }: HomeProps) {
         >
           <motion.h2
             variants={homeItemVariants}
-            className="text-[32px] md:text-[42px] font-bold font-serif text-white tracking-[0.2em] drop-shadow"
+            className="text-[32px] md:text-[42px] font-bold font-serif text-white tracking-[0.2em] drop-shadow-[0_2px_12px_rgba(0,0,0,0.45)]"
           >
             职业发展
           </motion.h2>
 
           <motion.p
             variants={homeItemVariants}
-            className="text-[16px] md:text-[18px] text-white/95 font-serif font-light tracking-[0.15em] leading-snug md:leading-relaxed max-w-2xl mx-auto drop-shadow"
+            className="text-[16px] md:text-[18px] text-white font-serif font-light tracking-[0.15em] leading-snug md:leading-relaxed max-w-2xl mx-auto drop-shadow-[0_2px_8px_rgba(0,0,0,0.45)]"
           >
             聚山野灵粹，也聚同频英才
           </motion.p>
 
           <motion.div variants={homeItemVariants} className="pt-1">
-            <span className="inline-flex items-center justify-center px-8 py-2 bg-white/15 backdrop-blur-sm border border-white/30 rounded-full text-white hover:text-[#FFD700] hover:border-[#FFD700] transition-colors duration-300 text-[14px] font-semibold tracking-[0.2em]">
+            <span className="inline-flex items-center justify-center px-8 py-2 bg-[#3c8639]/75 backdrop-blur-sm border border-white/45 rounded-full text-white hover:bg-[#3c8639] hover:text-[#FFD700] transition-colors duration-300 text-[14px] font-semibold tracking-[0.2em] shadow">
               查看详情
             </span>
           </motion.div>
