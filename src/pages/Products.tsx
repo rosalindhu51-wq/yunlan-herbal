@@ -55,7 +55,7 @@ export default function Products({ onSelectProduct }: ProductsProps) {
     <div className="font-sans bg-[#FAF8F5] min-h-screen pb-24">
 
       {/* 1. BANNER */}
-      <section className="relative h-[42vh] md:h-[75vh] w-full overflow-hidden bg-[#2f6f2d] flex items-center justify-center text-center pt-12 md:pt-16">
+      <section className="relative h-[50vh] md:h-screen min-h-[640px] w-full overflow-hidden bg-[#2f6f2d] flex items-center justify-center text-center pt-12 md:pt-16">
         <div className="absolute inset-0 z-0">
           <img
             src="./images/herb-ingredients.webp"
@@ -81,7 +81,7 @@ export default function Products({ onSelectProduct }: ProductsProps) {
 
       {/* 2. PRODUCT CARDS */}
       <section id="products-section-2" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-8 md:mt-16 relative z-20">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-12 max-w-5xl mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-12 max-w-6xl mx-auto">
 
           <div
             onClick={() => onSelectProduct('ganoderma')}
@@ -132,7 +132,7 @@ export default function Products({ onSelectProduct }: ProductsProps) {
 
       {/* 3. CAROUSEL */}
       <section className="mt-14 md:mt-20 px-4 max-w-7xl mx-auto flex flex-col items-center">
-        <div className="relative w-full max-w-[1000px] h-[380px] sm:h-[520px] rounded-3xl overflow-hidden shadow-2xl border border-gray-200/80 bg-[#2f6f2d] group">
+        <div className="relative w-full max-w-6xl h-[420px] sm:h-[580px] rounded-3xl overflow-hidden shadow-2xl border border-gray-200/80 bg-[#2f6f2d] group">
           <AnimatePresence mode="wait">
             <motion.div
               key={currentSlide}

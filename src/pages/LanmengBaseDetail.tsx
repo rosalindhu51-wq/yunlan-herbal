@@ -20,7 +20,7 @@ export default function LanmengBaseDetail({ onNavigate, onSelectArticle }: Lanme
     <div className="pt-0 font-sans bg-[#FAF8F5] min-h-screen pb-20">
 
       {/* HERO BANNER */}
-      <section className="relative h-[55vh] min-h-[400px] w-full overflow-hidden bg-[#2f6f2d] flex items-center justify-center text-center">
+      <section className="relative h-[70vh] md:h-screen min-h-[600px] w-full overflow-hidden bg-[#2f6f2d] flex items-center justify-center text-center">
         <div className="absolute inset-0 z-0">
           <img src="./images/brand-origin.webp" alt="清岚生态谷溯源" className="w-full h-full object-cover" />
           <div className="absolute inset-0 bg-gradient-to-b from-black/25 via-black/20 to-black/35" />
@@ -222,23 +222,6 @@ export default function LanmengBaseDetail({ onNavigate, onSelectArticle }: Lanme
             </div>
           </section>
         )}
-
-        <div className="pt-10 mt-10 border-t border-gray-200 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <button
-            onClick={() => (onSelectArticle ? onSelectArticle('traceability') : onNavigate('brand-trace'))}
-            className="w-full sm:w-auto min-h-[44px] inline-flex items-center justify-center px-8 py-3 bg-white text-[#3c8639] border border-[#3c8639] hover:bg-[#3c8639] hover:text-white rounded-full text-sm font-semibold cursor-pointer"
-          >
-            <ChevronLeft className="w-4 h-4 mr-1" />
-            <span>返回溯源活动</span>
-          </button>
-          <button
-            onClick={() => onNavigate('products')}
-            className="w-full sm:w-auto min-h-[44px] inline-flex items-center justify-center px-8 py-3 bg-[#3c8639] text-white hover:bg-[#2d662b] rounded-full text-sm font-semibold cursor-pointer"
-          >
-            <span>前往产品中心</span>
-            <ArrowRight className="w-4 h-4 ml-1" />
-          </button>
-        </div>
 
       </div>
 

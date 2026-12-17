@@ -14,7 +14,7 @@ export default function TraceabilityFactory({ onNavigate }: TraceabilityFactoryP
     <div className="font-sans bg-[#2f6f2d] text-white min-h-screen">
 
       {/* BANNER 1: 简洁高级主视觉 */}
-      <section className="relative h-screen min-h-[600px] w-full overflow-hidden flex flex-col items-center justify-center text-center bg-[#2f6f2d] px-4">
+      <section className="relative h-screen min-h-[680px] w-full overflow-hidden flex flex-col items-center justify-center text-center bg-[#2f6f2d] px-4">
         <div className="absolute inset-0 z-0">
           <img
             src="./images/brand-craft.webp"
@@ -47,7 +47,7 @@ export default function TraceabilityFactory({ onNavigate }: TraceabilityFactoryP
       </section>
 
       {/* BANNER 2: 三道核心工艺 */}
-      <section className="relative min-h-[560px] py-20 w-full overflow-hidden flex flex-col items-center justify-center text-center bg-[#2f6f2d] px-4">
+      <section className="relative h-screen min-h-[680px] py-16 w-full overflow-hidden flex flex-col items-center justify-center text-center bg-[#2f6f2d] px-4">
         <div className="absolute inset-0 z-0">
           <img
             src="./images/herb-ingredients.webp"
@@ -55,23 +55,23 @@ export default function TraceabilityFactory({ onNavigate }: TraceabilityFactoryP
             className="w-full h-full object-cover"
             loading="lazy"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-black/35 via-black/25 to-black/45" />
+          <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-black/20 to-black/35" />
         </div>
 
-        <div className="relative z-10 max-w-4xl mx-auto space-y-8">
+        <div className="relative z-10 max-w-6xl w-full mx-auto px-6 space-y-10">
           <h2 className="text-2xl sm:text-4xl font-bold font-serif tracking-[0.15em] text-white drop-shadow">
             三道核心工艺
           </h2>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-left">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 lg:gap-8 text-left">
             {[
               { code: '01', title: '生态初选', desc: '按采收时令与外观特征建立分级筛查标准，保留原生草本质感。' },
               { code: '02', title: '低温精研', desc: '严格控制加工温度与环境洁净度，避免高温对天然风味造成损耗。' },
               { code: '03', title: '批次溯源', desc: '每一批次建立独立检验档案编号，实现全链路信息清晰可查。' }
             ].map((item) => (
-              <div key={item.code} className="bg-black/35 backdrop-blur-md border border-white/25 rounded-2xl p-6 space-y-2">
-                <span className="text-xs font-mono font-bold text-[#FFD700]">{item.code}</span>
-                <h3 className="text-lg font-bold font-serif text-white">{item.title}</h3>
-                <p className="text-xs sm:text-sm text-white/90 leading-relaxed">{item.desc}</p>
+              <div key={item.code} className="bg-white/88 backdrop-blur-md border border-white/60 rounded-3xl p-8 lg:p-10 space-y-3 shadow-xl">
+                <span className="text-sm font-mono font-bold text-[#3c8639]">{item.code}</span>
+                <h3 className="text-xl font-bold font-serif text-[#2d662b]">{item.title}</h3>
+                <p className="text-sm sm:text-base text-gray-700 leading-relaxed">{item.desc}</p>
               </div>
             ))}
           </div>

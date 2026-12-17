@@ -82,7 +82,7 @@ export default function NewsDetail({ articleId, onNavigate }: NewsDetailProps) {
     <div className="pt-0 font-sans bg-white pb-16">
 
       {/* 1. THEME BANNER */}
-      <section className={`relative w-full overflow-hidden bg-[#2f6f2d] flex items-center justify-center text-center transition-all duration-500 ${activeGallery ? 'h-[440px]' : 'h-[62vh] sm:h-[75vh] min-h-[460px]'}`}>
+      <section className={`relative w-full overflow-hidden bg-[#2f6f2d] flex items-center justify-center text-center transition-all duration-500 ${activeGallery ? 'h-[440px]' : 'h-screen min-h-[600px]'}`}>
         <div className="absolute inset-0 z-0">
           <img
             src={
@@ -209,7 +209,7 @@ export default function NewsDetail({ articleId, onNavigate }: NewsDetailProps) {
             {/* 1. 社会公益 */}
             {currentArticleId === 'charity' && (
               <div className="space-y-8">
-                <div className="relative max-w-[1140px] w-full mx-auto px-3 sm:px-14 flex items-center justify-center">
+                <div className="relative max-w-7xl w-full mx-auto px-3 sm:px-14 flex items-center justify-center">
                   <button
                     onClick={() => setCurrentCharitySlide((prev) => (prev - 1 + charitySlides.length) % charitySlides.length)}
                     className="absolute left-0 sm:left-1 top-1/2 -translate-y-1/2 z-20 w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-white text-gray-800 hover:bg-[#3c8639] hover:text-white shadow-md border border-gray-200 flex items-center justify-center cursor-pointer"
@@ -218,7 +218,7 @@ export default function NewsDetail({ articleId, onNavigate }: NewsDetailProps) {
                     <ChevronLeft className="w-5 h-5" />
                   </button>
 
-                  <div className="relative max-w-[1000px] w-full aspect-[5/3] rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl border border-[#3c8639]/20 bg-[#2f6f2d]">
+                  <div className="relative max-w-6xl w-full aspect-[5/3] rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl border border-[#3c8639]/20 bg-[#2f6f2d]">
                     <AnimatePresence mode="wait">
                       <motion.div
                         key={currentCharitySlide}
@@ -265,7 +265,7 @@ export default function NewsDetail({ articleId, onNavigate }: NewsDetailProps) {
                   </button>
                 </div>
 
-                <div className="pt-2 max-w-[1000px] mx-auto">
+                <div className="pt-2 max-w-6xl mx-auto">
                   <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4">
                     {charitySlides.map((item, idx) => (
                       <div
@@ -291,22 +291,13 @@ export default function NewsDetail({ articleId, onNavigate }: NewsDetailProps) {
                     浏览完整活动图集 →
                   </button>
                 </div>
-
-                <div className="pt-6 border-t border-gray-100 flex items-center justify-between">
-                  <button onClick={() => onNavigate('home')} className="min-h-[44px] px-6 py-2.5 bg-white text-[#3c8639] border border-[#3c8639] hover:bg-[#3c8639] hover:text-white rounded-full text-xs font-semibold cursor-pointer">
-                    返回首页
-                  </button>
-                  <button onClick={() => onNavigate('products')} className="min-h-[44px] px-6 py-2.5 bg-[#3c8639] text-white hover:bg-[#2d662b] rounded-full text-xs font-semibold cursor-pointer">
-                    前往产品中心
-                  </button>
-                </div>
               </div>
             )}
 
             {/* 2. 溯源活动 */}
             {currentArticleId === 'traceability' && (
               <div className="space-y-10">
-                <div className="relative max-w-[1140px] w-full mx-auto px-3 sm:px-14 flex items-center justify-center">
+                <div className="relative max-w-7xl w-full mx-auto px-3 sm:px-14 flex items-center justify-center">
                   <button
                     onClick={() => setCurrentValleySlide((prev) => (prev - 1 + valleySlides.length) % valleySlides.length)}
                     className="absolute left-0 sm:left-1 top-1/2 -translate-y-1/2 z-20 w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-white text-gray-800 hover:bg-[#3c8639] hover:text-white shadow-md border border-gray-200 flex items-center justify-center cursor-pointer"
@@ -315,7 +306,7 @@ export default function NewsDetail({ articleId, onNavigate }: NewsDetailProps) {
                     <ChevronLeft className="w-5 h-5" />
                   </button>
 
-                  <div className="relative max-w-[1000px] w-full aspect-[5/3] rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl border border-[#3c8639]/20 bg-[#2f6f2d]">
+                  <div className="relative max-w-6xl w-full aspect-[5/3] rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl border border-[#3c8639]/20 bg-[#2f6f2d]">
                     <AnimatePresence mode="wait">
                       <motion.div
                         key={currentValleySlide}
@@ -362,7 +353,7 @@ export default function NewsDetail({ articleId, onNavigate }: NewsDetailProps) {
                   </button>
                 </div>
 
-                <div className="pt-2 max-w-[1000px] mx-auto">
+                <div className="pt-2 max-w-6xl mx-auto">
                   <div className="grid grid-cols-2 gap-3 sm:gap-4">
                     {valleySlides.map((item, idx) => (
                       <div
@@ -388,15 +379,6 @@ export default function NewsDetail({ articleId, onNavigate }: NewsDetailProps) {
                     查看清岚生态谷溯源行程 →
                   </button>
                 </div>
-
-                <div className="pt-6 border-t border-gray-100 flex items-center justify-between">
-                  <button onClick={() => onNavigate('home')} className="min-h-[44px] px-6 py-2.5 bg-white text-[#3c8639] border border-[#3c8639] hover:bg-[#3c8639] hover:text-white rounded-full text-xs font-semibold cursor-pointer">
-                    返回首页
-                  </button>
-                  <button onClick={() => onNavigate('products')} className="min-h-[44px] px-6 py-2.5 bg-[#3c8639] text-white hover:bg-[#2d662b] rounded-full text-xs font-semibold cursor-pointer">
-                    前往产品中心
-                  </button>
-                </div>
               </div>
             )}
 
@@ -420,15 +402,6 @@ export default function NewsDetail({ articleId, onNavigate }: NewsDetailProps) {
                       </div>
                     </div>
                   ))}
-                </div>
-
-                <div className="pt-6 border-t border-gray-100 flex items-center justify-between">
-                  <button onClick={() => onNavigate('home')} className="min-h-[44px] px-6 py-2.5 bg-white text-[#3c8639] border border-[#3c8639] hover:bg-[#3c8639] hover:text-white rounded-full text-xs font-semibold cursor-pointer">
-                    返回首页
-                  </button>
-                  <button onClick={() => onNavigate('products')} className="min-h-[44px] px-6 py-2.5 bg-[#3c8639] text-white hover:bg-[#2d662b] rounded-full text-xs font-semibold cursor-pointer">
-                    前往产品中心
-                  </button>
                 </div>
               </div>
             )}

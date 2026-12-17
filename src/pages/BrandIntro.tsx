@@ -236,7 +236,7 @@ export default function BrandIntro({}: BrandIntroProps) {
   const cultureCards = [
     { en: 'MISSION', cn: '品牌使命', text: '聚山野灵粹，养日常清宁', img: './images/hero-mountain.webp' },
     { en: 'SLOGAN', cn: '品牌主张', text: '真山野，慢时光，轻滋养', img: './images/product-elixir.webp' },
-    { en: 'VISION', cn: '品牌愿景', text: '让东方本草智慧融入现代生活日常', img: './images/brand-museum.webp' },
+    { en: 'VISION', cn: '品牌愿景', text: '东方本草，融入生活日常', img: './images/brand-museum.webp' },
     { en: 'VALUES', cn: '核心理念', text: '自然共生，克制审美，品质透明', img: './images/herb-ingredients.webp' },
   ];
 
@@ -380,7 +380,7 @@ export default function BrandIntro({}: BrandIntroProps) {
       </section>
 
       {/* SECTION 3: BRAND CULTURE */}
-      <section id="section-culture-fullscreen" className="relative py-16 md:py-24 w-full bg-[#FAF8F5]">
+      <section id="section-culture-fullscreen" className="relative min-h-screen flex flex-col justify-center py-24 w-full bg-[#FAF8F5]">
         <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10 md:space-y-12">
           <div className="text-center max-w-2xl mx-auto space-y-2">
             <h2 className="text-2xl sm:text-[32px] font-bold text-black tracking-widest font-serif">品牌文化</h2>
@@ -390,7 +390,7 @@ export default function BrandIntro({}: BrandIntroProps) {
 
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6 lg:gap-8">
             {cultureCards.map((c) => (
-              <div key={c.en} className="bg-white rounded-2xl md:rounded-[28px] overflow-hidden border border-gray-200 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col group h-[240px] sm:h-[380px]">
+              <div key={c.en} className="bg-white rounded-2xl md:rounded-[28px] overflow-hidden border border-gray-200 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col group h-[240px] sm:h-[380px] md:h-[430px]">
                 <div className="h-[46%] sm:h-1/2 w-full overflow-hidden relative">
                   <img src={c.img} alt={c.cn} className="w-full h-full object-cover group-hover:scale-105 transition-all duration-500" />
                 </div>
@@ -414,8 +414,13 @@ export default function BrandIntro({}: BrandIntroProps) {
           setSelectedTimelineYear={setSelectedTimelineYear}
         />
 
-        <div className="hidden md:flex relative w-full flex-col justify-between py-20 space-y-12">
-          <div className="max-w-5xl mx-auto px-4 w-full">
+        <div className="hidden md:flex relative w-full min-h-screen flex-col justify-between pt-28 pb-10 space-y-8">
+          <div className="text-center space-y-1.5">
+            <span className="text-[11px] font-mono tracking-[0.28em] text-[#3c8639] font-bold uppercase">BRAND MILESTONES</span>
+            <h2 className="text-3xl font-bold font-serif text-[#2d662b]">发展历程</h2>
+          </div>
+
+          <div className="max-w-6xl mx-auto px-4 w-full">
             <AnimatePresence mode="wait">
               <motion.div
                 key={selectedTimelineYear}
@@ -423,14 +428,14 @@ export default function BrandIntro({}: BrandIntroProps) {
                 animate={{ opacity: 1, scale: 1 }}
                 exit={{ opacity: 0.3 }}
                 transition={{ duration: 0.3 }}
-                className="bg-white rounded-[32px] border border-gray-200 overflow-hidden shadow-xl grid grid-cols-1 md:grid-cols-2 h-[360px]"
+                className="bg-white rounded-[32px] border border-gray-200 overflow-hidden shadow-xl grid grid-cols-1 md:grid-cols-12 h-[440px]"
               >
-                <div className="relative overflow-hidden bg-gray-100 h-full">
+                <div className="relative overflow-hidden bg-gray-100 h-full md:col-span-7">
                   <img src={currentTimelineEvent.image} alt={selectedTimelineYear} className="w-full h-full object-cover" />
                 </div>
-                <div className="p-10 flex flex-col justify-center space-y-5 h-full text-left">
-                  <span className="text-5xl font-mono font-black text-[#3c8639] leading-none">{selectedTimelineYear}</span>
-                  <p className="text-base text-gray-700 font-serif leading-relaxed text-justify">{currentTimelineEvent.text}</p>
+                <div className="md:col-span-5 p-10 lg:p-14 flex flex-col justify-center space-y-5 h-full text-left">
+                  <span className="text-5xl lg:text-6xl font-mono font-black text-[#3c8639] leading-none">{selectedTimelineYear}</span>
+                  <p className="text-base lg:text-lg text-gray-700 font-serif leading-loose text-justify">{currentTimelineEvent.text}</p>
                 </div>
               </motion.div>
             </AnimatePresence>
@@ -442,7 +447,7 @@ export default function BrandIntro({}: BrandIntroProps) {
               className="absolute top-1/2 left-0 h-[3px] bg-[#3c8639] -translate-y-1/2 transition-all duration-500"
               style={{ width: `${((timelineYears.indexOf(selectedTimelineYear) + 0.5) / timelineYears.length) * 100}%` }}
             />
-            <div className="relative max-w-[90%] mx-auto flex justify-between">
+            <div className="relative max-w-6xl mx-auto flex justify-between">
               {timelineYears.map((year) => {
                 const isSelected = selectedTimelineYear === year;
                 return (

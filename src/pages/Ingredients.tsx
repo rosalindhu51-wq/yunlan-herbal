@@ -118,7 +118,7 @@ export default function Ingredients({ anchor }: IngredientsProps) {
 
   return (
     <div id="ingredients-page" className="pt-14 sm:pt-20 bg-[#F5F4F0] min-h-screen font-sans text-gray-800 overflow-x-hidden">
-      <section className="pt-4 pb-12 sm:py-16 w-full bg-[#F5F4F0] flex flex-col items-center justify-center relative">
+      <section className="pt-4 pb-12 sm:py-16 w-full bg-[#F5F4F0] min-h-[calc(100vh-80px)] flex flex-col items-center justify-center relative">
         <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
 
           <div className="text-center space-y-1 sm:space-y-2 mb-6 sm:mb-8">
@@ -139,7 +139,7 @@ export default function Ingredients({ anchor }: IngredientsProps) {
               <ChevronLeft className="w-6 h-6" />
             </button>
 
-            <div className="w-full max-w-[930px] px-1">
+            <div className="w-full max-w-[1120px] px-1">
               <AnimatePresence mode="wait" custom={direction}>
                 <motion.div
                   key={currentSlide}
@@ -149,7 +149,7 @@ export default function Ingredients({ anchor }: IngredientsProps) {
                   animate="center"
                   exit="exit"
                   transition={{ duration: 0.45 }}
-                  className="w-full max-w-[930px] h-auto md:h-[560px] bg-white rounded-[18px] md:rounded-[24px] border border-gray-200/80 shadow-md relative flex flex-col justify-between overflow-hidden p-2 sm:p-4"
+                  className="w-full max-w-[1120px] h-auto md:h-[600px] bg-white rounded-[18px] md:rounded-[24px] border border-gray-200/80 shadow-md relative flex flex-col justify-between overflow-hidden p-2 sm:p-4"
                 >
                   <div className="relative w-full h-[220px] sm:h-[320px] md:h-[410px] overflow-hidden rounded-[14px] md:rounded-[18px]">
                     <img

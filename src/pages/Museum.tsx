@@ -21,7 +21,7 @@ export default function Museum({ onNavigate }: MuseumProps) {
     {
       title: '产品陈列区',
       align: 'left',
-      image: './images/product-spore.webp',
+      image: './images/product-elixir.webp',
       line1: '山野本源，克制器形——',
       line2: '让每一份草本器皿都以纯净舒展的姿态与你相遇。'
     },
@@ -38,7 +38,7 @@ export default function Museum({ onNavigate }: MuseumProps) {
     <div className="bg-[#2f6f2d] min-h-screen font-sans text-white">
 
       {/* 空间展厅首屏 */}
-      <section className="relative h-screen min-h-[600px] w-full overflow-hidden flex items-center justify-center text-center bg-[#2f6f2d]">
+      <section className="relative h-screen min-h-[680px] w-full overflow-hidden flex items-center justify-center text-center bg-[#2f6f2d]">
         <div className="absolute inset-0 z-0">
           <img
             src="./images/brand-museum.webp"
@@ -65,7 +65,7 @@ export default function Museum({ onNavigate }: MuseumProps) {
       {spaces.map((sp) => (
         <section
           key={sp.title}
-          className={`relative h-[82vh] min-h-[540px] w-full overflow-hidden flex items-center bg-[#2f6f2d] px-6 sm:px-16 md:px-24 ${
+          className={`relative h-screen min-h-[680px] w-full overflow-hidden flex items-center bg-[#2f6f2d] px-6 sm:px-16 md:px-24 ${
             sp.align === 'right' ? 'justify-end text-right' : 'justify-start text-left'
           }`}
         >
@@ -74,8 +74,8 @@ export default function Museum({ onNavigate }: MuseumProps) {
             <div
               className={`absolute inset-0 ${
                 sp.align === 'right'
-                  ? 'bg-gradient-to-l from-black/45 via-black/15 to-transparent'
-                  : 'bg-gradient-to-r from-black/45 via-black/15 to-transparent'
+                  ? 'bg-gradient-to-l from-black/38 via-black/12 to-transparent'
+                  : 'bg-gradient-to-r from-black/38 via-black/12 to-transparent'
               }`}
             />
           </div>
@@ -93,15 +93,6 @@ export default function Museum({ onNavigate }: MuseumProps) {
           </div>
         </section>
       ))}
-
-      <div className="bg-[#FAF8F5] py-12 px-4 text-center">
-        <button
-          onClick={() => onNavigate('products')}
-          className="min-h-[44px] px-8 py-3 bg-[#3c8639] hover:bg-[#2d662b] text-white rounded-full font-serif font-bold text-sm tracking-wider shadow-md transition-colors cursor-pointer"
-        >
-          前往产品中心
-        </button>
-      </div>
 
     </div>
   );

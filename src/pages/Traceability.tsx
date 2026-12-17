@@ -67,7 +67,7 @@ export default function Traceability({ onNavigate }: TraceabilityProps) {
     <div className="font-sans bg-[#2f6f2d] text-white min-h-screen">
 
       {/* BANNER 1 */}
-      <section className="relative h-[70vh] min-h-[520px] w-full overflow-hidden flex flex-col items-center justify-center text-center bg-[#2f6f2d]">
+      <section className="relative h-screen min-h-[640px] w-full overflow-hidden flex flex-col items-center justify-center text-center bg-[#2f6f2d]">
         <div className="absolute inset-0 z-0">
           <img src="./images/brand-craft.webp" alt="现代工艺工坊" className="w-full h-full object-cover" />
           <div className="absolute inset-0 bg-gradient-to-b from-black/25 via-black/20 to-black/35" />
